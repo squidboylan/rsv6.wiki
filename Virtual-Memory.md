@@ -1,0 +1,1 @@
+xv6 provides paging support for user processes, it's all 32 bit which in theory is a fair bit simpler than implementing it for 64 bit
