@@ -1,0 +1,1 @@
+The shell provides simple command processing and forking in order to run new processes and inspect the system state.
